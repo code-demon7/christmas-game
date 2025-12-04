@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Multiplayer Christmas Tree — جربها مع صاحبك</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body dir="rtl">
+  <header>
+    <h1>🎄 Multiplayer Christmas Tree</h1>
+    <div class="controls">
+      <button id="musicToggle">تشغيل موسيقى</button>
+      <button id="clearBtn">مسح الزينة</button>
+      <span id="timer">الوقت: 05:00</span>
+      <span id="points">نقاط: 0</span>
+    </div>
+  </header>
+
+  <main>
+    <div class="left">
+      <canvas id="treeCanvas" width="480" height="640"></canvas>
+      <div class="palette">
+        <img class="item" data-type="star" src="https://i.imgur.com/Mu8WC8s.png" />
+        <img class="item" data-type="ball" src="https://i.imgur.com/H6dtY0u.png" />
+        <img class="item" data-type="gift" src="https://i.imgur.com/KUe6o1P.png" />
+        <img class="item" data-type="light" src="https://i.imgur.com/3aX3X0m.png" />
+      </div>
+    </div>
+
+    <aside class="right">
+      <div class="room">
+        <label>اسمك:</label>
+        <input id="name" placeholder="اكتب اسمك" />
+        <button id="joinBtn">انضم للغرفة</button>
+        <p id="roomLink"></p>
+      </div>
+
+      <div class="chat">
+        <div id="chatBox"></div>
+        <input id="chatInput" placeholder="اكتب رسالة..." />
+        <button id="sendChat">أرسل</button>
+      </div>
+
+      <div class="instructions">
+        <h3>طريقة اللعب</h3>
+        <ol>
+          <li:>انقر على أي عنصر من لوحة الزينة ثم انقر على الشجرة لوضعه.</li:>
+          <li>كل قطعة تضيفها تضيف نقطة للفريق.</li>
+          <li>شارك رابط الغرفة مع صاحبك لتتزيّنوا معاً في نفس الوقت.</li>
+        </ol>
+      </div>
+    </aside>
+  </main>
+
+  <audio id="bgm" loop>
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_9f1b5b3d4d.mp3?filename=magical-piano-111494.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/script.js"></script>
+</body>
+</html>

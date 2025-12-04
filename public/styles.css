@@ -1,0 +1,20 @@
+
+:root{--bg:#071226;--panel:#0e2a38;--accent:#ffd166}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#fff;font-family:Tahoma,Arial,Helvetica,sans-serif}
+header{padding:14px;text-align:center;background:linear-gradient(90deg,#072233,#0a3a4f)}
+h1{margin:0 0 8px 0}
+.controls{display:flex;gap:8px;justify-content:center;align-items:center}
+.controls button{padding:6px 10px;border-radius:8px;border:none;cursor:pointer}
+main{display:flex;gap:12px;padding:12px}
+.left{flex:1}
+.right{width:320px;background:var(--panel);padding:12px;border-radius:10px}
+.palette{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}
+.item{width:56px;height:56px;cursor:pointer;border-radius:8px;border:2px solid rgba(255,255,255,0.08)}
+#treeCanvas{background:#072b18;border-radius:8px;display:block;margin:0 auto}
+.chat{margin-top:12px}
+#chatBox{height:220px;overflow:auto;background:#041a15;padding:8px;border-radius:6px}
+#chatBox p{margin:6px 0}
+input, button{font-size:14px}
+.room input{width:100%;padding:8px;margin-top:6px;border-radius:6px;border:1px solid #234}
+.instructions{margin-top:12px;background:#052328;padding:8px;border-radius:6px}
